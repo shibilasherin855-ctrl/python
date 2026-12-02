@@ -1,0 +1,30 @@
+import graphics.rectangle
+from graphics.circle import area, perimeter
+from graphics.graphics_3d import cuboid, sphere
+
+l = int(input("Enter length of rectangle: "))
+b = int(input("Enter breadth of rectangle: "))
+
+print("\nRectangle")
+print("Area:", graphics.rectangle.area(l, b))
+print("Perimeter:", graphics.rectangle.perimeter(l, b))
+
+r = int(input("\nEnter radius of circle: "))
+
+print("\nCircle")
+print("Area:", area(r))
+print("Perimeter:", perimeter(r))
+
+l = int(input("\nEnter length of cuboid: "))
+b = int(input("Enter breadth of cuboid: "))
+h = int(input("Enter height of cuboid: "))
+
+print("\nCuboid")
+print("Surface Area:", cuboid.area(l, b, h))
+print("Perimeter:", cuboid.perimeter(l, b, h))
+
+r = int(input("\nEnter radius of sphere: "))
+
+print("\nSphere")
+print("Surface Area:", sphere.area(r))
+print("Circumference:", sphere.perimeter(r))
